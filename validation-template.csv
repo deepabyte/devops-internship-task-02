@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Pass: valid row is accepted,Pass: validator returned no errors,PASS,tests/test_ci_checks.py::test_normal_input_passes
+T02,Missing or empty input,Fail: empty dataset or required value is rejected,Fail as expected: validation error returned,PASS,tests/test_ci_checks.py::test_missing_or_empty_input_fails
+T03,Constraint violation,"Fail: invalid ID, stage, or negative duration is rejected",Fail as expected: constraint errors returned,PASS,tests/test_ci_checks.py::test_constraint_violation_fails
